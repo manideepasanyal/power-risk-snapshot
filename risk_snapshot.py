@@ -10,7 +10,7 @@ Run:
   pip install pandas matplotlib python-dateutil
   python risk_snapshot.py --csv data/your_file.csv --year 2024
 
-Author: <your name>
+Author: Manideepa
 """
 
 import argparse
